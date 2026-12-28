@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use this repository or reference the WearBP study, please cite it as below."
+type: software
+title: "WearBP: Adaptive PPG Sampling for Cuffless Blood Pressure Tracking Under Power Constraints"
+version: 0.1.0
+date-released: 2026-12-28
+url: "https://github.com/drose11-25/WearBP"
+repository-code: "https://github.com/drose11-25/WearBP"
+authors:
+  - family-names: "Li"
+    given-names: "Lingjie"
+    email: "lilingjieai@163.com"
+    affiliation: "School of Statistics and Data Science, Zhejiang Gongshang University, Hangzhou 310018, China"
+  - family-names: "Wang"
+    given-names: "Weiyang"
+    email: "weiyang.wang@pop.zjgsu.edu.cn"
+    affiliation: "School of Statistics and Data Science, Zhejiang Gongshang University, Hangzhou 310018, China"
+keywords:
+  - adaptive sampling
+  - blood pressure tracking
+  - cuffless blood pressure estimation
+  - photoplethysmography
+  - power consumption
+  - signal quality
+license: MIT
